@@ -1,0 +1,62 @@
+{
+  "rules": {
+    "consent": {
+      "rule": "consent",
+      "requireBoth": true,
+      "requireExactShiftIds": true,
+      "requireCurrentRevision": true
+    },
+    "rest": {
+      "rule": "rest",
+      "minRestMinutes": 720,
+      "requireCompleteWindow": true,
+      "requireExplicitAvailability": true
+    },
+    "qualification": {
+      "rule": "qualification",
+      "requireAllSkills": true,
+      "managerApprovalRequired": true
+    }
+  },
+  "receipts": {
+    "consent": {
+      "receiptId": "qr_3d31c5b7b7204b5d931d8862",
+      "verified": true,
+      "sourceObject": "sha256-be59aa111d9cb83908f4740e79d44f6236ddcd07f233bcecc8884c626199cf25"
+    },
+    "rest": {
+      "receiptId": "qr_45e185e450984960af52c355",
+      "verified": true,
+      "sourceObject": "sha256-945e178d3f36bd688f4a2caf60bd6877dc646fd0c061a710906e10a14e705439"
+    },
+    "qualification": {
+      "receiptId": "qr_f4dc79a3573741aba2ae6539",
+      "verified": true,
+      "sourceObject": "sha256-5719117e0b7370e6cfa8dc80dc88f2e16581f53166a44ec77b02199abbe07337"
+    }
+  },
+  "cases": {
+    "eligible": {
+      "status": "READY_FOR_MANAGER_REVIEW",
+      "reasons": [],
+      "applied": false
+    },
+    "restConflict": {
+      "status": "HOLD",
+      "reasons": [
+        "Insufficient rest: worker-1 B/C"
+      ],
+      "applied": false
+    },
+    "staleConsent": {
+      "status": "HOLD",
+      "reasons": [
+        "Stale proposal revision",
+        "Missing or stale exact consent: worker-1",
+        "Missing or stale exact consent: worker-2"
+      ],
+      "applied": false
+    }
+  },
+  "meaning": "Receipt verifies the retrieved policy, not the truth of a roster or authority to publish changes."
+}

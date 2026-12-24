@@ -1,0 +1,23 @@
+✔ a valid swap is reviewable and never applied (4.488937ms)
+✔ stale revision (0.722746ms)
+✔ missing consent (0.40192ms)
+✔ wrong exact shift pair (0.394846ms)
+✔ unknown skill (0.356469ms)
+✔ no availability (0.335291ms)
+✔ roster window incomplete (0.230472ms)
+✔ rest against unchanged shift (0.184054ms)
+✔ overlap against unchanged shift (0.215935ms)
+✔ duplicate shift IDs (0.310755ms)
+✔ non-UTC dates rejected (0.326838ms)
+✔ threshold from returned policy changes result (0.196365ms)
+✔ conflicting duplicate consent stays on hold (0.234138ms)
+✔ string is not completeness evidence (0.138064ms)
+✔ decision threshold matches exact minimum (0.123846ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 179.736922
